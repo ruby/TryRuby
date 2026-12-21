@@ -143,6 +143,8 @@ class TryRuby
         language = 'tr'
       when 'fr'
         language = 'fr'
+      when 'fa-ir', 'fa'
+        language = 'fa-IR'
       else
         language = 'en'
       end
@@ -152,7 +154,7 @@ class TryRuby
     end
 
     # Update lang attribute
-    $document.root.attr('lang', language)
+    $document.root['lang'] = language
 
     language
   end
