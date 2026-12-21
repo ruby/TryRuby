@@ -1,5 +1,5 @@
 ---
-lang: FA
+lang: FA-IR
 title: متاسفانه، از شعر نان تست خوشتان نیامد
 answer: (toast){0}
 load: prev

@@ -1,5 +1,5 @@
 ---
-lang: FA
+lang: FA-IR
 title: ذخیره شد، کنار گذاشته شد
 answer: \[12, 35, 47\]
 load: ticket = [12, 47, 35]
