@@ -1,7 +1,7 @@
 ---
 lang:   FA-IR
 title:  نیک آن باشد که انجامش نکوست
-answer: نیک آن باشد که انجامش نکوست
+answer: All's Well That Ends Well
 ok:     True
 error:  از 1605 به‌عنوان پارامتر دوم استفاده کن
 load:   prev

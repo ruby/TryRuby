@@ -1,7 +1,7 @@
 ---
 lang:   FA-IR
 title:  وارونگی بیش از حد
-answer: ^\["More still did (.+)
+answer: ^\["یک لقمه (.+)
 load:   prev
 ok:     بله، تقریبا همان چیزی که می‌خواستیم
 error:  

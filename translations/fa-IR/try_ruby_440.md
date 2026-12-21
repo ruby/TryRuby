@@ -1,7 +1,7 @@
 ---
 lang: FA-IR
 title: گرسنه‌ام
-answer: ^گرسنه نیستم
+answer: ^Me not hungry
 ok: Yes
 error: هیچ‌وقت ساعت ۱۰ صبح گرسنه نیستم!
 ---
