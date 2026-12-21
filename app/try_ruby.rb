@@ -154,7 +154,7 @@ class TryRuby
     end
 
     # Update lang attribute
-    $document.root.attr('lang', language)
+    $document.root['lang'] = language
 
     language
   end
