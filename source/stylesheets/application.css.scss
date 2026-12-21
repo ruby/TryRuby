@@ -243,10 +243,9 @@ pre {
   border-left: .5rem solid var(--primary-color);
   background: var(--code-light-background-color);
 
-  :lang(fa-IR) & {
+  :lang(fa-IR) &:not(.CodeMirror pre) {
     border-left: unset;
     border-right: .5rem solid var(--primary-color);
-    background: var(--code-light-background-color);
   }
 
   code {
