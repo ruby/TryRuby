@@ -143,7 +143,7 @@ class TryRuby
         language = 'tr'
       when 'fr'
         language = 'fr'
-      when 'fa-IR', 'fa'
+      when 'fa-ir', 'fa'
         language = 'fa-IR'
       else
         language = 'en'
