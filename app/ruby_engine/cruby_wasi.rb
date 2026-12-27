@@ -7,9 +7,9 @@ class RubyEngine
   class CRubyWASI < RubyEngine
     REQUIRED_SCRIPTS = [
         {
-            # https://www.jsdelivr.com/package/npm/@ruby/wasm-wasi?version=2.8.1&tab=files&path=dist
-            src: "https://cdn.jsdelivr.net/npm/@ruby/wasm-wasi@2.8.1/dist/index.umd.js",
-            integrity: "sha256-sxHtVJLn+brnck+saGLUKbu/JEP7pilIBgChJvVdjko=",
+            # https://www.jsdelivr.com/package/npm/@ruby/wasm-wasi?version=2.11.0&tab=files&path=dist
+            src: "https://cdn.jsdelivr.net/npm/@ruby/wasm-wasi@2.11.0/dist/index.umd.js",
+            integrity: "sha256-+B003aOUDGkdIaw3AoLRLKlMvno2JcFwIUVrCFGPbh8=",
             crossorigin: "anonymous"
         },
         {
