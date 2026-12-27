@@ -1,5 +1,5 @@
 ## Building image ##
-FROM ruby:3.4.8-slim-trixie AS builder
+FROM ruby:4.1.0-slim-trixie AS builder
 # install build dependencies
 RUN apt update && apt install make gcc g++ libffi-dev libssl-dev nodejs git -y
 COPY ./Gemfile /app/Gemfile
