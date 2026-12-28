@@ -110,6 +110,7 @@ class TryRuby
     $document.on(:click, '#btn_copy') { do_copy }
     $document.on(:click, '#btn_next') { do_next }
     $document.on(:click, '#btn_back') { do_back }
+    $document.on(:change, '#tryruby-index') { do_goto }
 
     # Get language from cookie and start AJAX request to get content
     get_content_from_server(get_language)
@@ -175,9 +176,19 @@ class TryRuby
   end
 
   def update_json(items)
+    previous_items = @items
+    if @current_item
+      @current_item.update_current_edit(@editor.value, @output.value)
+    end
+
     @items = {}
     items.each do |k, v|
-      @items[k.to_i] = Lesson.new(k, v)
+      step = k.to_i
+      item = Lesson.new(k, v)
+      if previous = previous_items && previous_items[step]
+        item.update_current_edit(previous.saved_editor, previous.saved_output)
+      end
+      @items[step] = item
     end
     @loaded = true
 
@@ -186,8 +197,15 @@ class TryRuby
     # Fill index select-box
     create_index
 
-    # If session cookie found, go to last step and update page
-    switch_to_last_used
+    if previous_items
+      # Keep the current lesson and its work when replacing translated content.
+      @current_item = @items[@step] || @items[1]
+      @step = @current_item.step
+      update_screen(@current_item)
+    else
+      # On initial load, resume the last lesson from the session cookie.
+      switch_to_last_used
+    end
   end
 
   # Add the 'load' Ruby code from the previous lesson to the current one
@@ -213,7 +231,6 @@ class TryRuby
     end
 
     $document.at_css('#tryruby-index').inner_html = index
-    $document.on(:change, '#tryruby-index') { do_goto }
   end
 
   def create_engine_options
